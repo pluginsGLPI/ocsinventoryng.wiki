@@ -167,4 +167,4 @@ Il est désormais possible de faire des recherches sur ces clés via le moteur d
 
 ## Import en masse (mode expert)
 
-[[Import en masse|Mode d'emploi]]
+[[Import en masse|Import en masse]]
