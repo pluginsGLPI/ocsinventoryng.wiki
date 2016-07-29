@@ -5,7 +5,7 @@ L'extension est composée de :
 
 # Installation
 
-* Sous Linux, le package "php-cli" ou "php5-cli" doit être installé
+* Sous Linux, le package "php-cli" ou doit être installé
 * Copiez les fichiers dans le répertoire plugins de GLPI.
 * Changer le propriétaire de tous les fichiers et répertoires pour le user apache 
 * Rendre exécutables les scripts dans le répertoire scripts 
@@ -32,41 +32,41 @@ Les scripts sont disponibles dans le répertoire scripts/ de l'extension.
 
 sh : 
 
-    @sh ocsng_fullsync.sh --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
+    sh ocsng_fullsync.sh --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]
 
 
 ou :
 
-    @php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
+    php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]
 
 
 *  Sous **Windows** le script est lancé avec la commande
 
 bat : 
 
-    @php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
+    php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]
 
 
 Si la commande **php** n'est pas dans un dossier de votre PATH, éditez et utilisez le fichier ''run.bat'' en renseignant les chemins corrects :
 
-    @SET path_php='C:OCSNGxamppphp'
+    SET path_php='C:\OCSNG\xampp\php'
 
-    SET plugin_glpi='C:OCSNGxampphtdocsglpipluginsmass_ocs_importscripts'@
+    SET plugin_glpi='C:\OCSNG\xampp\htdocs\glpi\plugins\ocsinventoryng\scripts'
 
 Il est possible de suivre en temps réel l'exécution des scripts.
-L'interface est accessible dans le menu Plugins >> Import en masse OCS.
+L'interface est accessible dans le menu Plugins >> OCS Inventory NG >> Exécution des scripts de la synchronisation automatique.
 
     ## Lancement via cron
 
     Ajouter le script dans la crontab de votre user apache (www-data pour debian) : 
 
-    @*/5 * * * *  /var/www/glpi/plugins/massocsimport/scripts/ocsng_fullsync.sh --thread_nbr=2 --server_id=1@
+    */5 * * * *  /var/www/glpi/plugins/ocsinventoryng/scripts/ocsng_fullsync.sh --thread_nbr=2 --server_id=1
 
 par exemple, pour lancer le scripts toutes les 5 minutes
 
 Pour Debian/Ubuntu, si la tâche CRON ci-dessus ne fonctionne pas, essayez plutôt :
 
-    @*/5 * * * * php /var/www/glpi/plugins/massocsimport/scripts/run.php --thread_nbr=2 --server_id=1@
+    @*/5 * * * * php /var/www/glpi/plugins/massocsimport/scripts/run.php --thread_nbr=2 --server_id=1
 
 # Interface de suivi des exécutions des scripts
 
