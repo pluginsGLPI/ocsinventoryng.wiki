@@ -35,6 +35,6 @@ You can also check rights in tab "Link OCSNG" of the profile
 In plugin menu, you will find old menus of massocsimport on the right place.
 
 
-h3. Import en masse
+### Import en masse
 
 [[en_massimport_manual|User manual]]
