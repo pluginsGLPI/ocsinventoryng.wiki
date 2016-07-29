@@ -1,5 +1,5 @@
 Welcome to the ocsinventoryng wiki!
 
-## [[Documentations|Documentation française]]
+## [[Documentation française|Documentation française]]
 
-## [[EN_Documentations|English documentation]]
+## [[English documentation|English documentation]]
