@@ -108,19 +108,19 @@ On peut ainsi ignorer l'import de certains logiciels ou de certaines imprimantes
 
 Cette fonctionnalité permet de rendre l'ajout ou la mise à jour d'un objet d'inventaire impossible si un autre possède déjà une valeur identique. Ce mécanisme s'applique sur les ajouts manuels, mais aussi sur l'import depuis une source externe comme OCSNG. Ainsi vous pouvez interdire la génération de doublons en ajoutant un contrôle d'unicité sur le nom ou numéro de série d'un ordinateur.
 
-## Utilisation
+# Utilisation
 
 La liaison avec OCSNG permet d'importer et de synchroniser des ordinateurs présents dans OCSNG. Il est aussi possible de lier un ordinateur présent dans OCSNG avec un de GLPI (pas déjà lié). Ces actions peuvent être automatisées. Voir aussi la Section *Import en masse* (mode expert)
 
-# Synchroniser des ordinateurs déjà importés : 
+## Synchroniser des ordinateurs déjà importés : 
 Met à jour dans GLPI un ordinateur qui a été modifié dans OCSNG.
 Seuls les ordinateurs modifiés dans OCSNG apparaissent dans cette liste. Sélectionner ceux à synchroniser et valider.
-# Importer de nouveaux ordinateurs : 
+## Importer de nouveaux ordinateurs : 
 Seuls les ordinateurs qui existent dans OCSNG mais pas dans GLPI apparaissent. Sélectionner ceux à importer et valider.
 Une fonction de prévisualisation, disponible uniquement en mode multi-entités permet de voir dans quelle entité l'ordinateur sera importé.
-# Lier de nouveaux ordinateurs à des ordinateurs existants : 
+## Lier de nouveaux ordinateurs à des ordinateurs existants : 
 Permet de lier des ordinateurs créés manuellement dans GLPI à des ordinateurs inventoriés dans OCSNG.
-# Nettoyer les liens entre GLPI et OCSNG : 
+## Nettoyer les liens entre GLPI et OCSNG : 
 Cette fonctionnalité permet de purger les liens cassés dans la table qui gère la liaison des ordinateurs entre GLPI et OCSNG.
 Un lien stocké dans cette table est dit "cassé" si :
 
@@ -130,12 +130,12 @@ L'ordinateur lié n'existe plus dans OCSNG.
 La liste permet de choisir quelles entrées sont à nettoyer.
 Une fonction d'affichage par entité, disponible uniquement en mode multi-entités, permet de voir la dernière entité à laquelle l'ordinateur a appartenu.
 
-## Visualisation des informations sur l'inventaire GLPI
+# Visualisation des informations sur l'inventaire GLPI
 
-# Formulaire principal de l'ordinateur
+## Formulaire principal de l'ordinateur
 Dans le cas d'une utilisation de GLPI couplé avec OCSNG, différentes informations sur l'importation sont disponibles sur le formulaire principal (date inventaire, date d'importation...)
 
-# Onglet Lien OCSNG de l'ordinateur
+## Onglet Lien OCSNG de l'ordinateur
 Il permet de visualiser les champs qui ont été modifiés manuellement après l'import de l'ordinateur depuis OCSNG, par exemple la modification du lieu suite au déplacement d'un ordinateur.
 Chaque donnée provenant automatiquement d'OCSNG et modifiée manuellement par un utilisateur passe à l'état verrouillé, c'est à dire que quelque soit la valeur transmise par OCSNG, elle ne sera pas mise à jour.
 
@@ -143,7 +143,7 @@ Depuis cet onglet il est également possible de déverrouiller un champ afin qu'
 Enfin un bouton *Forcer la synchronisation* permet d'actualiser de façon complète les données en provenance d'OCSNG. Tous les champs sont synchronisés, et pas seulement ceux modifiés depuis la dernière synchronisation. Même en utilisant *Forcer la synchronisation*, les champs verrouillés ne sont pas synchronisés avec OCSNG.
 L'onglet est vide si l'ordinateur dans GLPI n'est pas lié avec un ordinateur OCSNG.
 
-# Onglet Base de registre de l'ordinateur
+## Onglet Base de registre de l'ordinateur
 L'import de clés de registre depuis OCSNG est possible.
  - Activer la remontée du registre dans OCSNG et déclarer les clés de registre à inventorier;
  - Dans la configuration de serveur OCSNG, Onglet Options d'importation, Activer la synchronisation de la Base de registre.
@@ -153,4 +153,4 @@ Il est désormais possible de faire des recherches sur ces clés via le moteur d
 
 ## Import en masse (mode expert)
 
-[[fr_massimport_manuel|Mode d'emploi]]
+[[Import en masse|Mode d'emploi]]
