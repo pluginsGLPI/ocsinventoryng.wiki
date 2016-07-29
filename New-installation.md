@@ -147,4 +147,4 @@ You can make searches on this keys via the GLPI search engine.
 
 ## Massive import (expert mode)
 
-[[en_massimport_manual|User manual]]
+[[Massive import|Massive import]]
