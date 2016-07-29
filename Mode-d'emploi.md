@@ -10,7 +10,7 @@ L'extension est composée de :
 * Changer le propriétaire de tous les fichiers et répertoires pour le user apache 
 * Rendre exécutables les scripts dans le répertoire scripts 
 * Connectez-vous à GLPI
-* Sur la fiche de chaque serverur OCS, l'option "méthode de synchronisation" permet de basculer du mode standard au mode expert 
+* Sur la fiche de chaque serveur OCS, l'option "méthode de synchronisation" permet de basculer du mode standard au mode expert 
 
 # Configuration
 
@@ -28,33 +28,45 @@ Le script de synchronisation adapté à la plateforme, est à lancer à la main 
 # Lancement du script
 
 Les scripts sont disponibles dans le répertoire scripts/ de l'extension.
-*  Sous **Linux** le script est lancé avec l'une des  commandes :
+*  Sous **Linux** le script est lancé avec l'une des commandes :
 
-@sh ocsng_fullsync.sh --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
+sh : 
+
+    @sh ocsng_fullsync.sh --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
+
+
 ou :
-@php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
 
-*  Sous **Windows** le script est lancé avec la commande 
-@php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
+    @php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
+
+
+*  Sous **Windows** le script est lancé avec la commande
+
+bat : 
+
+    @php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]@
+
 
 Si la commande **php** n'est pas dans un dossier de votre PATH, éditez et utilisez le fichier ''run.bat'' en renseignant les chemins corrects :
 
-@SET path_php='C:OCSNGxamppphp'
+    @SET path_php='C:OCSNGxamppphp'
 
-SET plugin_glpi='C:OCSNGxampphtdocsglpipluginsmass_ocs_importscripts'@
+    SET plugin_glpi='C:OCSNGxampphtdocsglpipluginsmass_ocs_importscripts'@
 
 Il est possible de suivre en temps réel l'exécution des scripts.
 L'interface est accessible dans le menu Plugins >> Import en masse OCS.
 
-## Lancement via cron
+    ## Lancement via cron
 
-Ajouter le script dans la crontab de votre user apache (www-data pour debian) :
-@*/5 * * * *  /var/www/glpi/plugins/massocsimport/scripts/ocsng_fullsync.sh --thread_nbr=2 --server_id=1@
+    Ajouter le script dans la crontab de votre user apache (www-data pour debian) : 
+
+    @*/5 * * * *  /var/www/glpi/plugins/massocsimport/scripts/ocsng_fullsync.sh --thread_nbr=2 --server_id=1@
 
 par exemple, pour lancer le scripts toutes les 5 minutes
 
 Pour Debian/Ubuntu, si la tâche CRON ci-dessus ne fonctionne pas, essayez plutôt :
-@*/5 * * * * php /var/www/glpi/plugins/massocsimport/scripts/run.php --thread_nbr=2 --server_id=1@
+
+    @*/5 * * * * php /var/www/glpi/plugins/massocsimport/scripts/run.php --thread_nbr=2 --server_id=1@
 
 # Interface de suivi des exécutions des scripts
 
