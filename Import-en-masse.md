@@ -28,7 +28,7 @@ Le script de synchronisation adapté à la plateforme, est à lancer à la main 
 # Lancement du script
 
 Les scripts sont disponibles dans le répertoire scripts/ de l'extension.
-*  Sous **Linux** le script est lancé avec l'une des commandes :
+*  Sous ***Linux*** le script est lancé avec l'une des commandes :
 
 sh : 
 
@@ -40,7 +40,7 @@ ou :
     php run.php --thread_nbr=[nombre de threads à lancer] --server_id=[ID du serveur OCS]
 
 
-*  Sous **Windows** le script est lancé avec la commande
+*  Sous ***Windows*** le script est lancé avec la commande
 
 bat : 
 
