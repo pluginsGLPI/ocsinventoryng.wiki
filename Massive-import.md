@@ -28,7 +28,7 @@ You can manually disable synchronization by clicking the button "Enable lock. In
 The synchronization script adapted to the platform, is launched by hand and / or via a scheduled task or a crontab
 
 Scripts are available in the GLPI/scripts directory.
-* On ** Linux ** the script is run with one of the commands:
+* On ***Linux*** the script is run with one of the commands:
 
 sh
 
@@ -39,7 +39,7 @@ or:
     php run.php - thread_nbr = [number of threads to run] - server_id = [ID server OCS]
 
 
-* Under ** Windows ** the script is run with the command
+* Under ***Windows*** the script is run with the command
 
 bat
 
