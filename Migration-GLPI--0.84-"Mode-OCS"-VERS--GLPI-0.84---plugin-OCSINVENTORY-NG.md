@@ -36,7 +36,7 @@ Vous pouvez également vérifier :
 Dans le menu du nouveau plugin OCS INVENTORY NG , vous retrouverez tous les anciens menu du plugin massocsimport dans la partie droite
 
 
-h3. Import en masse
+### Import en masse
 
 [[fr_massimport_manuel|Mode d'emploi]]
 
