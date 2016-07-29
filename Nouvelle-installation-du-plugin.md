@@ -1,5 +1,3 @@
-# Nouvelle installation
-
 Après la décompression de l'archive dans le dossier plugins de glpi connectez-vous sur GLPI en tant qu'administrateur :
 
 Menu : Configuration / Plugins / OCS Inventory NG / Installation
