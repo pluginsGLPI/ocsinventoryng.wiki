@@ -1,3 +1,14 @@
+# Détail des opérations à effectuer
+
+1. Installer & activer le plugin
+2. Créer un nouveau serveur (Configuration > Plugins > OCS Inventory NG > Serveurs OCSNG)
+3. Retourner dans le serveur et sélectionner les Options d'importation et les Informations générales
+4. Activer le serveur pour votre profil (si nécessaire)
+5. Configurer les règles (Règles d'affectation d'un élément à une entité / Règles d'import et de liaison des ordinateurs)
+6. Configurer l'action automatique d'import ou en mode expert le cron système
+
+# Installation
+
 Après la décompression de l'archive dans le dossier plugins de glpi connectez-vous sur GLPI en tant qu'administrateur :
 
 Menu : Configuration / Plugins / OCS Inventory NG / Installation
