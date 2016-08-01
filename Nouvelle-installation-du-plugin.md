@@ -152,17 +152,27 @@ Cette fonctionnalité permet de rendre l'ajout ou la mise à jour d'un objet d'i
 
 # Utilisation
 
+![Menu ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/menu.png "Menu ocsinventoryng")
+
+
 La liaison avec OCSNG permet d'importer et de synchroniser des ordinateurs présents dans OCSNG. Il est aussi possible de lier un ordinateur présent dans OCSNG avec un de GLPI (pas déjà lié). Ces actions peuvent être automatisées. Voir aussi la Section *Import en masse* (mode expert)
 
 ## Synchroniser des ordinateurs déjà importés : 
+
 Met à jour dans GLPI un ordinateur qui a été modifié dans OCSNG.
 Seuls les ordinateurs modifiés dans OCSNG apparaissent dans cette liste. Sélectionner ceux à synchroniser et valider.
+
 ## Importer de nouveaux ordinateurs : 
+
 Seuls les ordinateurs qui existent dans OCSNG mais pas dans GLPI apparaissent. Sélectionner ceux à importer et valider.
 Une fonction de prévisualisation, disponible uniquement en mode multi-entités permet de voir dans quelle entité l'ordinateur sera importé.
+
 ## Lier de nouveaux ordinateurs à des ordinateurs existants : 
+
 Permet de lier des ordinateurs créés manuellement dans GLPI à des ordinateurs inventoriés dans OCSNG.
+
 ## Nettoyer les liens entre GLPI et OCSNG : 
+
 Cette fonctionnalité permet de purger les liens cassés dans la table qui gère la liaison des ordinateurs entre GLPI et OCSNG.
 Un lien stocké dans cette table est dit "cassé" si :
 
