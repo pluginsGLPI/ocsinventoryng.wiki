@@ -37,6 +37,8 @@ Chaque serveur dispose d'une fiche contenant ses paramètres.
 
 ## Serveurs OCS :
 
+![Server ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/newserver.png "Server ocsinventoryng")
+
 Configuration de la connexion au serveur OCSNG. Par défaut, le serveur est défini sur _localhost_.
 Si les informations de connexion sont valides, les autres onglets de configuration apparaissent.
 
@@ -45,6 +47,8 @@ L'utilisateur qui se connecte à la base OCSNG doit avoir le droit d'écriture s
 * deleted_equiv : table qui liste les suppressions ou changement d'identifiants des ordinateurs dans OCSNG.
 
 ## Options d'importation :
+
+![Options ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/options.png "Options ocsinventoryng")
 
 * Chemin d'accès web de la console OCSNG : si le chemin d'accès est renseigné, un lien apparaîtra sur les fiches ordinateurs pour accéder directement à la fiche ordinateur dans OCSNG. 
 Nécessite le droit OCSNG en écriture. **Voir la gestion des droits**;
@@ -71,6 +75,8 @@ Si cette option est à oui et que le dictionnaire OCSNG n'est pas utilisé, aucu
         
 ## Informations générales :
 
+![Infos ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/infos.png "Infos ocsinventoryng")
+
 Permet de définir quelles informations d'un ordinateur doivent être importées dans GLPI. Exemple : numéro de série, fabricant, processeur...
 Pour les informations administratives OCSNG, en cas d'utilisation de *HARDWARE_ID* les fonctions de verrouillage du champs ne sont pas disponibles.
       
@@ -84,7 +90,11 @@ Menu : Administration > Règles
 
 ## Règles
 
+![Rules ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/rules.png "Rules ocsinventoryng")
+
 ### Règles d'affectation d'un élément à une entité :
+
+![Rules entity ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/ruleentity.png "Rules entity ocsinventoryng")
 
 Ce moteur a pour vocation de définir des règles qui permettent de définir l'entité et/ou le lieu de destination des ordinateurs à importer.
 Un certain nombre de critères sont disponibles : ceux reprenant des champs génériques (nom, description, numéro de série, domaine, adresse IP, sous-réseau) et aussi des champs venant de l'outil d'inventaire si celui-ci les propose.
@@ -101,6 +111,9 @@ Les règles d'affectation à une entité ne sont jouées que lors de l'import in
 Grâce au  mécanisme de liste noire de GLPI il est possible d'exclure certaines valeurs du traitement dans le moteur de règles comme certaines adresses IP ou MAC (par exemple une IP 127.0.0.1).
 
 ### Règles d'import et de liaison des ordinateurs :
+
+![Rules link ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/rulelink.png "Rules link ocsinventoryng")
+
 Ce moteur a pour vocation de définir des règles qui permettent d'importer, de lier ou de refuser des ordinateurs. Il remplace le formulaire de liaison automatique des ordinateurs précédemment présent dans la configuration de chaque serveur OCSNG.
 
 Cinématique d'import d'une machine provenant d'OCSNG :
