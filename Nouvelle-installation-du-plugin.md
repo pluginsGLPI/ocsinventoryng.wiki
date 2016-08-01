@@ -39,7 +39,8 @@ Chaque serveur dispose d'une fiche contenant ses paramètres.
 
 ![Server ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/newserver.png "Server ocsinventoryng")
 
-Configuration de la connexion au serveur OCSNG. Par défaut, le serveur est défini sur _localhost_.
+Configuration de la connexion au serveur OCSNG. 
+Par défaut, le serveur est défini sur _localhost_.
 Si les informations de connexion sont valides, les autres onglets de configuration apparaissent.
 
 L'utilisateur qui se connecte à la base OCSNG doit avoir le droit d'écriture sur certaines tables :
@@ -50,12 +51,15 @@ L'utilisateur qui se connecte à la base OCSNG doit avoir le droit d'écriture s
 
 ![Options ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/options.png "Options ocsinventoryng")
 
-* Chemin d'accès web de la console OCSNG : si le chemin d'accès est renseigné, un lien apparaîtra sur les fiches ordinateurs pour accéder directement à la fiche ordinateur dans OCSNG. 
-Nécessite le droit OCSNG en écriture. **Voir la gestion des droits**;
-* Limiter l'importation aux tags suivants* et *Exclure les tags suivants* permettent de filtrer les ordinateurs à importer selon le TAG défini dans l'agent OCSNG ;
-* Statut par défaut : permet de définir le statut que prendra l'ordinateur lors de son import depuis OCSNG. Il faut avoir créé au moins un statut.
-* Comportement lors de la déconnexion : permet de définir ce que GLPI fait d'un élément connecté lorsque celui ci n'est plus remonté par OCSNG. Exemple : un moniteur n'est plus remonté par OCSNG comme connecté à l'ordinateur. Les options sont conserver, mettre à la corbeille ou supprimer définitivement ;
-* Périphériques - Moniteurs - Imprimantes - Logiciels - Volumes - Base de registre - Machines virtuelles : permet de définir si GLPI doit remonter d'OCSNG ces différentes catégories ou non. Sur certaines catégories il faut configurer si l'import doit être global ou unique :
+* **Chemin d'accès web de la console OCSNG** : si le chemin d'accès est renseigné, un lien apparaîtra sur les fiches ordinateurs pour accéder directement à la fiche ordinateur dans OCSNG. 
+Nécessite le droit OCSNG en écriture. **Voir la gestion des droits** ;
+
+* **Limiter l'importation aux tags suivants** et **Exclure les tags suivants **permettent de filtrer les ordinateurs à importer selon le TAG défini dans l'agent OCSNG ;
+
+* **Statut par défaut** : permet de définir le statut que prendra l'ordinateur lors de son import depuis OCSNG. Il faut avoir créé au moins un statut.
+* **Comportement lors de la déconnexion** : permet de définir ce que GLPI fait d'un élément connecté lorsque celui ci n'est plus remonté par OCSNG. Exemple : un moniteur n'est plus remonté par OCSNG comme connecté à l'ordinateur. Les options sont conserver, mettre à la corbeille ou supprimer définitivement ;
+
+* **Périphériques - Moniteurs - Imprimantes - Logiciels - Volumes - Base de registre - Machines virtuelles** : permet de définir si GLPI doit remonter d'OCSNG ces différentes catégories ou non. Sur certaines catégories il faut configurer si l'import doit être global ou unique :
 
 _Import global_ : si un élément d'inventaire remonte avec le même nom depuis plusieurs ordinateurs, il ne sera créé qu'une seule fois dans GLPI et apparaîtra connecté sur les différents ordinateurs. Exemple : Imprimante1 est installée sur les ordinateurs PC1 et PC2, il n'y aura qu'une seule Imprimante1 dans GLPI, connectée à PC1 et PC2 ;
 
@@ -65,20 +69,20 @@ _Import unique sur numéro de série_ : ne s'applique qu'aux moniteurs. N'import
 
 _Import unique numéro de série uniquement_ : ne s'applique qu'aux moniteurs. N'importe dans GLPI que les moniteurs ayant un numéro de série.
             
-* Utiliser le dictionnaire logiciel d'OCSNG : désactivé par défaut. Tous les logiciels sont importés d'OCSNG. Voir la documentation OCSNG pour l'utilisation du dictionnaire OCSNG
+* **Utiliser le dictionnaire logiciel d'OCSNG** : désactivé par défaut. Tous les logiciels sont importés d'OCSNG. Voir la documentation OCSNG pour l'utilisation du dictionnaire OCSNG
 En cas d'utilisation du dictionnaire OCSNG, les règles du dictionnaire GLPI sont ignorées. Il est recommandé d'utiliser celui de GLPI. 
 Si cette option est à oui et que le dictionnaire OCSNG n'est pas utilisé, aucun logiciel ne sera importé. Dans ce cas, il suffit de remettre l'option à non et resynchroniser les postes.
 
-* Nombre d'éléments à synchroniser via l'action automatique OCSNG : indique le nombre de machines qui seront synchronisées par le mécanisme d'action automatique de GLPI (hors mode Expert).
+* **Nombre d'éléments à synchroniser via l'action automatique OCSNG** : indique le nombre de machines qui seront synchronisées par le mécanisme d'action automatique de GLPI (hors mode Expert);
 
-* Comportement à la suppression d'un ordinateur dans OCSNG : indique l'action à réaliser quand un ordinateur importé dans GLPI disparaît d'OCS. Il est possible de le mettre à la corbeille, de le supprimer de GLPI ou de changer son statut.
+* **Comportement à la suppression d'un ordinateur dans OCSNG** : indique l'action à réaliser quand un ordinateur importé dans GLPI disparaît d'OCS. Il est possible de le mettre à la corbeille, de le supprimer de GLPI ou de changer son statut.
         
 ## Informations générales :
 
 ![Infos ocsinventoryng](https://raw.githubusercontent.com/pluginsGLPI/ocsinventoryng/master/wiki/infos.png "Infos ocsinventoryng")
 
 Permet de définir quelles informations d'un ordinateur doivent être importées dans GLPI. Exemple : numéro de série, fabricant, processeur...
-Pour les informations administratives OCSNG, en cas d'utilisation de *HARDWARE_ID* les fonctions de verrouillage du champs ne sont pas disponibles.
+Pour les informations administratives OCSNG, en cas d'utilisation de **HARDWARE_ID** les fonctions de verrouillage du champs ne sont pas disponibles.
       
 Une liste noire des adresses IPs et MACS à ignorer pour les ports réseaux peut être définie dans les listes noires (voir Intitulés du cœur).  
 Cet intitulé permet de définir un ensemble de valeurs qui seront exclues de certains traitements : adresse IP ou MAC pour l'affectation d'une machine remontée d'OCS à une entité.
