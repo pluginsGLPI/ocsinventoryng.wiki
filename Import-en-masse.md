@@ -77,5 +77,3 @@ En cliquant sur l'identifiant du script s'ouvre un 3ème onglet qui affiche le d
 Le deuxième onglet affiche la liste des machines qui n'ont pu être importées depuis OCS.
 Certaines informations provenant de l'inventaire OCS sont affichées, afin d'aider à la détection des problèmes.
 Pour les machines présentes dans cet onglet, il est possible d'effectuer un import manuel. Il suffit, pour cela, de sélectionner les ordinateurs et l'entité destination. Appuyer ensuite sur "Importer", et l'import s'effectue.
-
-Si le plugin **Désinstallation de matériels** est installé, une option apparaît alors, qui permet de supprimer les machines non importées directement dans la base de données d'OCS.
