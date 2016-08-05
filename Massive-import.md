@@ -6,7 +6,7 @@ The extension is composed of:
 
 # Installation
 
-* On Linux, the package "php-cli must be installed
+* On Linux, the package "php-cli" must be installed
 * Copy the files in the plugins directory of GLPI.
 * Changing the owner of all files and directories to the apache user
 * Make executable scripts in the scripts directory
