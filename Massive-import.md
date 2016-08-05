@@ -71,5 +71,3 @@ The first tab shows a list of all the scripts launched. For each of them, a summ
 Visualization interface machines not imported
 
 The second tab displays the list of machines that have been imported from OCS. Some information from the OCS inventory are displayed to help identify problems. For machines in this tab, you can perform a manual import. It suffices for this, select the computers and the destination entity. Then press "Import" and import occurs.
-
-If the 'uninstall' plugin is installed, you get a new option to delete computers not imported directly into OCS database.
