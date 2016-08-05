@@ -18,6 +18,7 @@ The extension is composed of:
 The extension has several configuration options:
 
 * **Show processes where nothing has been changed** : yes even if the process did not change are displayed in the list.
+* **Authorize the OCSNG update** : if plugin **Item uninstall** (uninstall) is installed, we can delete the computer form the list **Computers not imported by automatic actions** (massive action).
 * **Number of seconds to refresh the page (not refreshrate 0)**: indicates the frequency in seconds to refresh the detail page of a script is refreshed. If the value is 0, the page is not redisplayed.
 
 You can manually disable synchronization by clicking the button "Enable lock. In this case, a file lock is placed on the file system. This prevents the script to start synchronization. This option allows you to temporarily disable the synchronization process, for a system of GLPI Update, for example.
