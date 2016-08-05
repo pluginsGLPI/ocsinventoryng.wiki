@@ -15,9 +15,8 @@ L'extension est composée de :
 # Configuration
 
 L'extension possède différentes options de configuration :
-* Afficher les processus où rien n'a été modifié : si oui alors même les processus n'ayant rien modifié sont affichés dans la liste. 
-* Effacer les processus après xx heures : indique le nombre d'heures pendant lesquelles les données d'un script sont gardées en base. (par défaut à 24)
-* Rafraîchir les informations d'un processus toutes les  x minutes : indique la fréquence de rafraichissement en secondes de la page de détail d'un script est rafraichie. Si la valeur est 0, la page n'est jamais réaffichée.
+* **Montrer les traitements quand rien n'a changé** : si oui alors même les processus n'ayant rien modifié sont affichés dans la liste. 
+* **Rafraîchir les information du processus chaque x secondes** : indique la fréquence de rafraîchissement en secondes de la page de détail d'un script est rafraîchie. Si la valeur est 0, la page n'est jamais ré affichée.
 
 Il est possible de désactiver manuellement la synchronisation en cliquant sur le bouton "Activer le verrouillage". Dans ce cas, un fichier de lock est posé sur le système de fichiers. Celui-ci empêche le script de synchronisation de se lancer. Cette option permet d'arrêter temporairement le processus de synchronisation OCS pendant une mise à jour de GLPI par exemple.
 
