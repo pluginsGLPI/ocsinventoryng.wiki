@@ -16,7 +16,7 @@ L'extension est composée de :
 
 L'extension possède différentes options de configuration :
 * **Montrer les traitements quand rien n'a changé** : si oui alors même les processus n'ayant rien modifié sont affichés dans la liste.
-* **Autoriser la mise à jour d'OCSNG** : si le plugin **Désinstallation de matériel** (uninstall) est installé, on peut supprimer l'ordinateur depuis la liste des **Ordinateurs non importés par la synchronisation automatique**
+* **Autoriser la mise à jour d'OCSNG** : si le plugin **Désinstallation de matériel** (uninstall) est installé, on peut supprimer l'ordinateur depuis la liste des **Ordinateurs non importés par la synchronisation automatique** (action de masse).
 * **Rafraîchir les information du processus chaque x secondes** : indique la fréquence de rafraîchissement en secondes de la page de détail d'un script est rafraîchie. Si la valeur est 0, la page n'est jamais ré affichée.
 
 Il est possible de désactiver manuellement la synchronisation en cliquant sur le bouton "Activer le verrouillage". Dans ce cas, un fichier de lock est posé sur le système de fichiers. Celui-ci empêche le script de synchronisation de se lancer. Cette option permet d'arrêter temporairement le processus de synchronisation OCS pendant une mise à jour de GLPI par exemple.
