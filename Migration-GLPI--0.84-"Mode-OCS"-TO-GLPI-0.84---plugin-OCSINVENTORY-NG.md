@@ -37,4 +37,4 @@ In plugin menu, you will find old menus of massocsimport on the right place.
 
 ### Import en masse
 
-[[en_massimport_manual|User manual]]
+[[Massive import|Massive import]]
