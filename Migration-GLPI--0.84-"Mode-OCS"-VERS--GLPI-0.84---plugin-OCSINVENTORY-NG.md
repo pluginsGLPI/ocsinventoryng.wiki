@@ -38,6 +38,4 @@ Dans le menu du nouveau plugin OCS INVENTORY NG , vous retrouverez tous les anci
 
 ### Import en masse
 
-[[fr_massimport_manuel|Mode d'emploi]]
-
-[[en_massimport_manual|User manual]]
+[[Import en masse|Import en masse]]
