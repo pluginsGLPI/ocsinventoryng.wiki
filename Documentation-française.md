@@ -22,3 +22,7 @@ Vous n'utilisiez pas le "mode OCS" dans GLPI et vous souhaitez utiliser GLPI + p
 ## [[Migration GLPI 0.83 -> 0.84| Migration GLPI <0.84 "Mode OCS" VERS  GLPI 0.84 + plugin OCSINVENTORY NG]]
 
 Vous utilisiez  le "mode OCS" dans GLPI et vous souhaitez utiliser GLPI + plugin OCSINVENTORY NG avec un serveur OCSNG.
+
+## [[Import IPDiscover| Import IPDiscover]]
+
+## [[Import SNMP| Import SNMP]]
