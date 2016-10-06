@@ -128,7 +128,7 @@ Les actions possibles sont
 
 * d'ignorer l'import de la machine, 
 * de la lier si possible sinon de l'importer
-*  de la lier si possible sinon de refuser l'import.
+* de la lier si possible sinon de refuser l'import.
 
 Le moteur s'arrête à la première règle vérifiée.
 La recherche d'une machine déjà présente dans GLPI se fait uniquement dans l'entité de destination de la machine.
