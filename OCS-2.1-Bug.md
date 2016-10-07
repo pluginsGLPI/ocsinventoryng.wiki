@@ -8,6 +8,6 @@ In this version, there is a bug which impact computer synchronization :
 
 Bug #1311852 and Bug #1296633 about CHECKSUM updated for all computers
 
-The plugin want to synchronize all the time all computers
+The plugin want to synchronize all the time all computers.
 
-So update you OCS Server to 2.1.1 or higher
+So update your OCS Server to 2.1.1 or higher
