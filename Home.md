@@ -5,3 +5,5 @@ Welcome to the ocsinventoryng wiki!
 ## [[English documentation|English documentation]]
 
 ## [[OCS 2.1 Bug|OCS 2.1 Bug]]
+
+## [[Software Import|Software Import]]
