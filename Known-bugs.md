@@ -1,4 +1,4 @@
-## [[OCS 2.1 Bug|OCS 2.1 Bug]]
+## [[OCS 2.1 Bug (7006)|OCS 2.1 Bug]]
 
 ## [[Software Import|Software Import]]
 
