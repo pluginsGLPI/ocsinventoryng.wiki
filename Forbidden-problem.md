@@ -16,7 +16,9 @@ Example :
 
 to
 
-    <Location /usr/share/ocsinventory-reports/ocsreports/plugins>
+    <Location /ocsreports/plugins>
+
+    
 
 
 
