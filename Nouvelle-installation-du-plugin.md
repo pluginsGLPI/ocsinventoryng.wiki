@@ -57,7 +57,7 @@ Nécessite le droit OCSNG en écriture. **Voir la gestion des droits** ;
 * **Limiter l'importation aux tags suivants** et **Exclure les tags suivants **permettent de filtrer les ordinateurs à importer selon le TAG défini dans l'agent OCSNG ;
 
 * **Statut par défaut** : permet de définir le statut que prendra l'ordinateur lors de son import depuis OCSNG. Il faut avoir créé au moins un statut.
-* **Comportement lors de la déconnexion** : permet de définir ce que GLPI fait d'un élément connecté lorsque celui ci n'est plus remonté par OCSNG. Exemple : un moniteur n'est plus remonté par OCSNG comme connecté à l'ordinateur. Les options sont conserver, mettre à la corbeille ou supprimer définitivement ;
+* **Comportement lors de la déconnexion** : permet de définir ce que GLPI fait du lien avec l'élément connecté lorsque celui ci n'est plus remonté par OCSNG. Exemple : un moniteur n'est plus remonté par OCSNG comme connecté à l'ordinateur. Les options sont conserver, mettre à la corbeille ou supprimer définitivement le lien;
 
 * **Périphériques - Moniteurs - Imprimantes - Logiciels - Volumes - Base de registre - Machines virtuelles** : permet de définir si GLPI doit remonter d'OCSNG ces différentes catégories ou non. Sur certaines catégories il faut configurer si l'import doit être global ou unique :
 
