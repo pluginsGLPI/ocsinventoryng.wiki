@@ -41,7 +41,7 @@ The user which be connected to the OCS database must have write rights on some t
 Need to have Write OCSNG right. *See Rights management*;
 * **Limit the import to the following tags and *Exclude the following tags* are use to filter computers to be imported by TAG defined in OCSNG agent;
 * **Default status: which status will be set on the computer form during its import from OCSNG. You must have at least one status created in GLPI.
-* **Comportment on deconnection: define action done by GLPI for a connected item when this item is no more inventoried by OCSNG. By example: a monitor is no more inventoried by OCSNG like connected to the computer. Options can be Conserved, dustbin or purged;
+* **Comportment on deconnection: define action done by GLPI for a link with connected item when this item is no more inventoried by OCSNG. By example: a monitor is no more inventoried by OCSNG like connected to the computer. Options can be Conserved, dustbin or purge the link with item;
 * **Peripherals - Monitors - Printers - Software - Disks - Registry - Virtual machines: define if GLPI must take this items from OCSNG or not. For some items, you must configure if import must be global or unique:
 
 _Global import_: if an inventory item has the same name for many computers, it will be created only one time in GLPI and will appear connected on these many computers. By example: the printer1 is installed on computers PC1 and PC2, there will have only one printer in GLPI, connected to PC1 and PC2;
