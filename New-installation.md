@@ -155,4 +155,4 @@ You can make searches on this keys via the GLPI search engine.
 
 ## Massive import (expert mode)
 
-[[Massive import|Massive import]]
+[[Massive import - Expert Mode|Massive import - Expert Mode]]
