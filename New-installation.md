@@ -102,9 +102,10 @@ Link between computers: if computer to import: serial number is already present 
 </pre>
 
 ## Rules for assets
-Example to asign a default status
+Example to assign a default status : 
+
 Criterias : Element - Computer / Automatic Inventory : Yes
-Action : Assign status
+Action : Assign Status
 
 ## Dictionaries:
 
