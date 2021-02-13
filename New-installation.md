@@ -37,23 +37,22 @@ The user which be connected to the OCS database must have write rights on some t
 
 ## Import options :
 
-* **Web URL for OCSNG console: if URL is set, a link appears on computer form to directly open the computer form in OCSNG. 
+* *Web URL for OCSNG console*: if URL is set, a link appears on computer form to directly open the computer form in OCSNG. 
 Need to have Write OCSNG right. *See Rights management*;
-* **Limit the import to the following tags and *Exclude the following tags* are use to filter computers to be imported by TAG defined in OCSNG agent;
-* **Default status: which status will be set on the computer form during its import from OCSNG. You must have at least one status created in GLPI.
-* **Comportment on deconnection: define action done by GLPI for a link with connected item when this item is no more inventoried by OCSNG. By example: a monitor is no more inventoried by OCSNG like connected to the computer. Options can be Conserved, dustbin or purge the link with item;
-* **Peripherals - Monitors - Printers - Software - Disks - Registry - Virtual machines: define if GLPI must take this items from OCSNG or not. For some items, you must configure if import must be global or unique:
+* *Limit the import to the following tags* and *Exclude the following tags* are use to filter computers to be imported by TAG defined in OCSNG agent;
+* *Comportment on deconnection* : define action done by GLPI for a link with connected item when this item is no more inventoried by OCSNG. By example: a monitor is no more inventoried by OCSNG like connected to the computer. Options can be Conserved, dustbin or purge the link with item;
+* *Peripherals - Monitors - Printers - Software - Disks - Registry - Virtual machines* : define if GLPI must take this items from OCSNG or not. For some items, you must configure if import must be global or unique:
 
 _Global import_: if an inventory item has the same name for many computers, it will be created only one time in GLPI and will appear connected on these many computers. By example: the printer1 is installed on computers PC1 and PC2, there will have only one printer in GLPI, connected to PC1 and PC2;
 _Unique import_: an item is created each time it's import from OCSNG. By example: the printer1 is installed on computers PC1 and PC2, there will have two printers in GLPI, one connected to PC1, the other connected to PC2;
 _Unique import on serial number_: only for monitors. Import the monitors in GLPI only if all monitors have a serial number.
 _Unique import serial number only_: only for monitors. Import in GLPI only monitors with serial number.
             
-* **Use OCSNG software dictionary: disabled by default. All software are imported from OCSNG. See OCSNG documentation to use OCSNG dictionary.
+* *Use OCSNG software dictionary* : disabled by default. All software are imported from OCSNG. See OCSNG documentation to use OCSNG dictionary.
 If you use OCSNG dictionary, rules of GLPI dictionary are ignored. We recommand to use GLPI dictionary. 
 If this option is defined to Yes and OCSNG dictionary not used, no software will be imported. To correct, set the option to No and re-synchronize all computers.
-* **Number of items to synchronize by OCSNG automatic task: number of computers that will by synchronized by GLPI automatic task.
-* **Comportment on deletion of a computer in OCSNG: action to do when a computer imported in GLPI disappears in OCSNG. You can put it in the dustbin, delete it from GLPI or change its status.
+* *Number of items to synchronize by OCSNG automatic task* : number of computers that will by synchronized by GLPI automatic task.
+* *Comportment on deletion of a computer in OCSNG* : action to do when a computer imported in GLPI disappears in OCSNG. You can put it in the dustbin, delete it from GLPI or change its status.
         
 ## Global information:
 
@@ -101,6 +100,11 @@ By example:
 Refuse imports for all computers from a specific OCSNG server: if OCSNG server is server 1, refuse import Yes.
 Link between computers: if computer to import: serial number is already present in GLPI Yes AND Search in GLPI computers with status is Available so OCSNG link assignes Link if possible, otherwise no import.
 </pre>
+
+## Rules for assets
+Example to asign a default status
+Criterias : Element - Computer / Automatic Inventory : Yes
+Action : Assign status
 
 ## Dictionaries:
 
