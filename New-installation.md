@@ -81,7 +81,7 @@ The engine stops on the first matched rule. So, the position of a rule is very i
 Rules to affect to an entity are only played during initial import of the computer in GLPI: so, when a computer is imported, there is no automatic process to change entity (except using automatic transfer in the GLPI's setup).
 In the rules engine, you can exclude some values of process, like IP or MAC addresses, with using the black list of GLPI (by example a 127.0.0.1 IP).
 
-### Rules to import and link computers:
+## Rules to import and link computers:
 This engine defines rules to import, link or refuse computers.
 Explanation of a computer import from OCSNG:
  - the engine to affect an entity processes the OCSNG computer. If the rule doesn't return an entity, the computer won't be imported. Otherwise, the process go on,
