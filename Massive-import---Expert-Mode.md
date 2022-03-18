@@ -52,7 +52,7 @@ If the command ** php ** is not in a folder in your PATH, edit and use the run.b
     SET plugin_glpi = 'C:\OCSNG\xampp\htdocs\glpi\plugins\ocsinventoryng\scripts'
 
 It is possible to track the execution of scripts.
-The interface is accessible from the menu Plugins > OCS Inventory Ng.
+The interface is accessible from the menu Tools > OCS Inventory Ng.
 
 # Launch via cron
 
