@@ -54,7 +54,7 @@ Si la commande **php** n'est pas dans un dossier de votre PATH, éditez et utili
     SET plugin_glpi='C:\OCSNG\xampp\htdocs\glpi\plugins\ocsinventoryng\scripts'
 
 Il est possible de suivre en temps réel l'exécution des scripts.
-L'interface est accessible dans le menu **Plugins > OCS Inventory NG > Exécution des scripts de la synchronisation automatique**.
+L'interface est accessible dans le menu **Outils > OCS Inventory NG > Exécution des scripts de la synchronisation automatique**.
 
     ## Lancement via cron
 
