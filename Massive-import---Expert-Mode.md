@@ -58,12 +58,12 @@ The interface is accessible from the menu Plugins > OCS Inventory Ng.
 
 Add the script in the crontab of your apache user (www-data for debian):
 
-    * / 5 * * * * / var / www / glpi / plugins / ocsinventoryng / scripts / ocsng_fullsync.sh - thread_nbr = 2 - server_id = 1
+    * / 5 * * * * /var/www/glpi/plugins/ocsinventoryng/scripts/ocsng_fullsync.sh -thread_nbr=2 -server_id=1
 
 for example, to run the script every 5 minutes
 
 For Debian / Ubuntu, if the cron job above does not work, try:
-    * / 5 * * * * php / var / www / glpi / plugins / ocsinventoryng/ scripts / run.php - thread_nbr = 2 - server_id = 1
+    * / 5 * * * * php /var/www/glpi/plugins/ocsinventoryng/scripts/run.php -thread_nbr=2 -server_id=1
 
 # Interface tracking script executions
 
