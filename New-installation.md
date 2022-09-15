@@ -29,7 +29,7 @@ Each server has a form for its parameters.
 ## OCS server:
 
 Connect configuration to OCS server. By default, the server is defined to _localhost_.
-If connection information are corrects, others configuration tab will appear.
+If connection informations are correct, others configuration tab will appear.
 
 The user which be connected to the OCS database must have write rights on some tables:
 * hardware: to update OCS checksum (field for modified data of the computer);
