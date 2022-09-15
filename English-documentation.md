@@ -7,7 +7,7 @@ This "OCSNG mode" has offer to our users a quick and easy interface for many yea
 
 Nevertheless this mode had a major drawback, it required perfect timing versions of GLPI with the OCS Inventory NG versions and makes difficult to maintain the whole.
 
-To solv ethis problem, it was decided to develop a GLPI plugin for  OCS Inventory NG and remove the "OCSNG mode" in the GLPI's version 0.84.
+To solve this problem, it was decided to develop a GLPI plugin for  OCS Inventory NG and remove the "OCSNG mode" in the GLPI's version 0.84.
 
 This plugin will allow better scalability interfacing GLPI / OCS Inventory NG.
 
